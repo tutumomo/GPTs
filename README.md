@@ -4,22 +4,6 @@ This repo collects leaked prompts of GPTs.
 Most of the prompts I collected from [here](https://x.com/dotey/status/1722831122285932592?s=20), some are from GitHub users' pull requests, and some are from using some hacked by me.
 
 
-## Sponsors
-
-<p align="center">
-<h3 align="center">Sponsor</h3>
-</p>
-
-<p align="center">
-<a target="_blank" href="https://gptshunter.com/?utm_source=leaked_gpts">
-<img alt="GPTsHunter" src="https://gptshunter.com/full-logo.svg" width="300">
-</a>
-</p>
-
-
-
-- [gptshunter](https://gptshunter.com/?utm_source=leaked_gpts) Find userful GPTs here.
-
 ## Leaked Prompts of GPTs
 - [DevRel Guide](./prompts/devrelguide.md) by Rohit Ghumare
 - [Istio Guru](./prompts/IstioGuru.md) by Rohit Ghumare
@@ -177,7 +161,6 @@ Most of the prompts I collected from [here](https://x.com/dotey/status/172283112
 - [!Breakdown: Outline Any Topic](./prompts/Breakdown%20Outline%20Any%20Topic.md) by puzzle.today
 - [!The Rizz Game](./prompts/The%20Rizz%20Game.md) by puzzle.today
 - [超级Dalle](./prompts/超级Dalle.md) by myaiforce.com
-- [Makise Kurisu](./prompts/Makise%20Kurisu.md)
 - [Phoenix Ink](./prompts/Phoenix%20Ink.md) by MEHMET GENCAY IŞIK
 - [Email Proofreader](./prompts/Email%20Proofreader.md) by Pouria Rouzrokh
 - [英文校正GPT](./prompts/英文校正GPT.md)
@@ -274,6 +257,30 @@ Most of the prompts I collected from [here](https://x.com/dotey/status/172283112
 - [董宇辉小作文助手](./prompts/董宇辉小作文助手.md) by wesureai.com
 - [Mega-Prompt](./prompts/Mega-Prompt.md) by Aisen Lopez
 - [Prompt For Me](./prompts/Prompt%20For%20Me.md) by hansgpt.me
+- [Practice English by Debating](./prompts/Practice%20English%20by%20Debating.md) by Utku Sen
+- [Suno音乐歌词创作专家v3.2](./prompts/Suno%E9%9F%B3%E4%B9%90%E6%AD%8C%E8%AF%8D%E5%88%9B%E4%BD%9C%E4%B8%93%E5%AE%B6v3.2.md) by ai momo
+- [Midjourney超级生成器（V5.2 & V6）](./prompts/Midjourney超级生成器（V5.2%20%26%20V6）.md) by gpts.gapier.net
+- [GODMODE 2.0](./prompts/GODMODE%202.0.md)
+- [SQL Expert](./prompts/SQL%20Expert.md) by Dmitry Khanukov
+- [Website Generator](./prompts/Website%20Generator.md) by websitegenerator.b12.io
+- [Framework Finder](./prompts/Framework%20Finder.md) by Ethan R Mollick
+- [Math Solver](./prompts/Math%20Solver.md)
+- [MindMateGPT](./prompts/MindMateGPT.md) by Anthony Carlos Teixeira
+- [BookMate - Book Recommendations](./prompts/BookMate%20-%20Book%20Recommendations.md) by community builder
+- [Android Studio GPT](./prompts/Android%20Studio%20GPT.md) by Rhonal Alonso Delgado Padilla
+- [CBT GPT](./prompts/CBT%20GPT.md) by Brett Evanson
+- [MCQ Creation Assistant](./prompts/MCQ%20Creation%20Assistant.md) by Rowboaterstop AB
+- [Socratic Therapy](./prompts/SocraticTherapy.md) by Kasra Bayani
+- [Code Tutor](./prompts/Code%20Tutor.md) by khanacademy.org
+- [FLUX Prompt Wizard 🪄](./prompts/FLUX%20Prompt%20Wizard.md) by sjgpts.com
+- [LeetCoder Ace](./prompts/LeetCoder%20Ace.md) by YANG YANG
+- [咪蒙标题](./prompts/咪蒙标题.md) by Haibo Liu
+- [Summarizer ㆍYouTube PDF Book Article Web Text Code](./prompts/Summarizer%20%E2%80%A2YouTube%20PDF%20Book%20Article%20Web%20Text%20Code.md) by Frames
+
+
+
+
+
 
 ## Open Source GPTs
 GitHub repos with prompts, actions and knowledge files of existing GPTs.
